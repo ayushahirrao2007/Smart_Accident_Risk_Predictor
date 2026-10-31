@@ -283,7 +283,6 @@ This project is intended for **educational and portfolio purposes**.
 **Ayush Ahirrao**
 
 Artificial Intelligence Student
-
 Machine Learning & AI Developer
 
 ---
